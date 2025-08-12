@@ -11,8 +11,8 @@ A simple Spring Boot application demonstrating **JWT (JSON Web Token)** based au
 
 
 ## 🛠 Tech Stack
-- **Java 21
+- **Java 21**
 - **Spring Boot** (Web, Security)
-- **JWT** (jjwt or auth0 java-jwt library)
+- **JWT** (jjwt-api,jjwt-impl,jjwt-jackson)
 - **Maven** (for build)
 - **MySQL** (for user storage, configurable)
